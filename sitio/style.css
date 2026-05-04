@@ -1,6 +1,5 @@
 /* ============================================================
    style.css — Arturo Esteva Castillo Portfolio
-   Dark, minimal, editorial
    ============================================================ */
 
 :root {
@@ -21,7 +20,6 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
 html { scroll-behavior: smooth; }
 
 body {
@@ -33,6 +31,127 @@ body {
   font-weight: 300;
   overflow-x: hidden;
 }
+
+/* ============================================================
+   SPLASH SCREEN
+   ============================================================ */
+.splash {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: #050505;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+.splash.hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+#network-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.splash-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.splash-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--accent);
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 0.4s forwards;
+}
+
+.splash-name {
+  font-family: var(--font-head);
+  font-size: clamp(4rem, 12vw, 9rem);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 0.6s forwards;
+}
+
+.splash-outline {
+  -webkit-text-stroke: 1.5px var(--text);
+  color: transparent;
+}
+
+.splash-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 2.5rem;
+  background: transparent;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 0.9s forwards;
+}
+
+.splash-btn:hover {
+  background: var(--accent);
+  color: #050505;
+  transform: translateY(-2px);
+}
+
+.splash-corner {
+  position: absolute;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--text-dim);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0;
+  animation: fadeIn 1s ease 1.2s forwards;
+}
+
+.splash-corner.tl { top: 2rem; left: 2.5rem; }
+.splash-corner.br { bottom: 2rem; right: 2.5rem; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ============================================================
+   PORTFOLIO WRAPPER
+   ============================================================ */
+.portfolio {
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+
+.portfolio.visible { opacity: 1; }
 
 /* ============================================================
    NAV
@@ -109,33 +228,6 @@ body {
   gap: 4rem;
 }
 
-.hero-eyebrow {
-  position: absolute;
-  top: -3rem;
-  left: 0;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: var(--text-muted);
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  letter-spacing: 0.05em;
-}
-
-.dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--accent);
-  display: inline-block;
-  animation: pulse 2s ease-in-out infinite;
-}
-
-@keyframes pulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50%       { opacity: 0.4; transform: scale(0.8); }
-}
-
 .hero-name {
   font-family: var(--font-head);
   font-size: clamp(4rem, 10vw, 8.5rem);
@@ -183,7 +275,6 @@ body {
   color: #0a0a0a;
   font-family: var(--font-mono);
   font-size: 0.8rem;
-  font-weight: 400;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   text-decoration: none;
@@ -371,7 +462,6 @@ body {
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 0;
   padding-left: 2rem;
   border-left: 1px solid var(--border);
 }
@@ -385,11 +475,7 @@ body {
   transition: opacity 0.5s ease, transform 0.5s ease;
 }
 
-.timeline-item.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
+.timeline-item.visible { opacity: 1; transform: translateY(0); }
 .timeline-item:last-child { border-bottom: none; }
 
 .timeline-dot {
@@ -491,7 +577,6 @@ body {
   font-size: 1.15rem;
   font-weight: 600;
   margin-bottom: 0.8rem;
-  color: var(--text);
 }
 
 .project-card p {
@@ -545,7 +630,6 @@ body {
 .contact-links {
   display: flex;
   flex-direction: column;
-  gap: 0;
   border-top: 1px solid var(--border);
 }
 
@@ -595,7 +679,6 @@ body {
 .footer-mono {
   font-family: var(--font-mono);
   font-size: 0.72rem;
-  color: var(--text-dim);
   letter-spacing: 0.08em;
 }
 
@@ -605,14 +688,11 @@ body {
 @media (max-width: 900px) {
   .nav { padding: 1.25rem 1.5rem; }
   .nav-links { gap: 1.5rem; }
-
   .hero { padding: 7rem 1.5rem 4rem; }
   .hero-content { flex-direction: column; align-items: flex-start; gap: 2.5rem; }
   .hero-right { flex: none; width: 100%; }
   .hero-scroll { display: none; }
-
   .section, .section.section-dark { padding: 5rem 1.5rem; }
-
   .about-grid { grid-template-columns: 1fr; gap: 3rem; }
   .skills-grid { grid-template-columns: 1fr 1fr; }
   .projects-grid { grid-template-columns: 1fr; }
@@ -624,4 +704,5 @@ body {
   .nav-links { display: none; }
   .skills-grid { grid-template-columns: 1fr; }
   .hero-name { font-size: 3.5rem; }
+  .splash-name { font-size: 3.5rem; }
 }

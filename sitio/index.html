@@ -11,224 +11,253 @@
 </head>
 <body>
 
-  <!-- NAV -->
-  <nav class="nav">
-    <span class="nav-logo">AEC</span>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-bg-grid"></div>
-    <div class="hero-content">
-      <p class="hero-eyebrow"><span class="dot"></span> Available for opportunities</p>
-      <h1 class="hero-name">Arturo<br>Esteva<br><span class="outline">Castillo</span></h1>
-      <div class="hero-right">
-        <p class="hero-role">Cloud & Systems<br>Engineer</p>
-        <p class="hero-tagline">Fall. Learn.<br>Build. Repeat.</p>
-        <a href="#contact" class="btn-primary">Get in touch</a>
-      </div>
+  <!-- ============================================================
+       SPLASH SCREEN
+  ============================================================ -->
+  <div class="splash" id="splash">
+    <canvas id="network-canvas"></canvas>
+    <div class="splash-content">
+      <p class="splash-eyebrow">Cloud & Systems Engineer</p>
+      <h1 class="splash-name">Arturo<br><span class="splash-outline">Esteva</span></h1>
+      <button class="splash-btn" id="enterBtn">
+        <span>Enter</span>
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+          <path d="M3 9h12M9 3l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
     </div>
-    <div class="hero-scroll">
-      <span>Scroll</span>
-      <div class="scroll-line"></div>
-    </div>
-  </section>
+    <div class="splash-corner tl">AEC</div>
+    <div class="splash-corner br">arturoesteva.com</div>
+  </div>
 
-  <!-- ABOUT -->
-  <section class="section" id="about">
-    <div class="section-label">01 — About</div>
-    <div class="about-grid">
-      <div class="about-left">
-        <h2 class="section-title">Building the infrastructure<br>the internet runs on.</h2>
-      </div>
-      <div class="about-right">
-        <p>I am a Cloud & Systems Engineer with a strong background in networking, telecom, cloud infrastructure, DevOps, SRE, and web application deployment. My experience connects the foundation of networks with modern cloud-native platforms, helping applications run reliably, securely, and efficiently in production.</p>
-        <p>I work with technologies such as AWS, Kubernetes, Docker, CI/CD pipelines, automation, monitoring, and infrastructure as code. I understand how web applications are deployed, scaled, monitored, and connected to the infrastructure behind them.</p>
-        <p>My focus is building reliable platforms for modern web services — from networking and cloud architecture to containers, observability, and production support.</p>
-        <div class="about-tags">
-          <span>AWS Certified</span>
-          <span>SRE Mindset</span>
-          <span>IaC First</span>
-          <span>Production-Grade</span>
-        </div>
-      </div>
-    </div>
-  </section>
+  <!-- ============================================================
+       PORTFOLIO
+  ============================================================ -->
+  <div class="portfolio" id="portfolio">
 
-  <!-- SKILLS -->
-  <section class="section section-dark" id="skills">
-    <div class="section-label">02 — Skills</div>
-    <h2 class="section-title centered">Core competencies</h2>
-    <div class="skills-grid">
-      <div class="skill-card">
-        <div class="skill-icon">☁</div>
-        <h3>Cloud Architecture & SRE</h3>
-        <ul>
-          <li>AWS — VPC, EC2, ALB/NLB, Auto Scaling</li>
-          <li>IAM, CloudFormation, CloudTrail</li>
-          <li>High availability & resiliency</li>
-          <li>SLI / SLO / SLA</li>
-          <li>Incident management & RCA</li>
-        </ul>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">⚙</div>
-        <h3>Infrastructure as Code</h3>
-        <ul>
-          <li>Terraform & CloudFormation</li>
-          <li>Python & Bash automation</li>
-          <li>CI/CD — GitHub Actions, Jenkins</li>
-          <li>Scalable, repeatable deployments</li>
-        </ul>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">◈</div>
-        <h3>Containers & Orchestration</h3>
-        <ul>
-          <li>Kubernetes & OpenShift</li>
-          <li>Docker</li>
-          <li>Microservices architecture</li>
-          <li>Production workload management</li>
-        </ul>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">◎</div>
-        <h3>Observability & Monitoring</h3>
-        <ul>
-          <li>Prometheus & Grafana</li>
-          <li>Datadog & CloudWatch</li>
-          <li>Centralized logging</li>
-          <li>Metrics, tracing & alerting</li>
-        </ul>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">⬡</div>
-        <h3>Networking & Security</h3>
-        <ul>
-          <li>AWS VPC, subnets, VPN</li>
-          <li>Transit Gateway, Route 53, CloudFront</li>
-          <li>IAM policies, NACLs, Security Groups</li>
-          <li>Zero Trust approach</li>
-        </ul>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">◇</div>
-        <h3>Leadership & Soft Skills</h3>
-        <ul>
-          <li>Cross-functional collaboration</li>
-          <li>Strong communication</li>
-          <li>Problem-solving mindset</li>
-          <li>High-pressure environments</li>
-        </ul>
-      </div>
-    </div>
-  </section>
+    <!-- NAV -->
+    <nav class="nav">
+      <span class="nav-logo">AEC</span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
 
-  <!-- EXPERIENCE -->
-  <section class="section" id="experience">
-    <div class="section-label">03 — Experience</div>
-    <h2 class="section-title">Where I've worked</h2>
-    <div class="timeline">
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="timeline-body">
-          <span class="timeline-company">DISH Wireless — EchoStar</span>
-          <h3>Systems Engineer</h3>
-          <p class="timeline-location">Denver, Colorado, USA</p>
-          <p>Cloud infrastructure and systems engineering for one of the first cloud-native 5G networks in the US, built on AWS and OpenShift.</p>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg-grid"></div>
+      <div class="hero-content">
+        <h1 class="hero-name">Arturo<br>Esteva<br><span class="outline">Castillo</span></h1>
+        <div class="hero-right">
+          <p class="hero-role">Cloud & Systems<br>Engineer</p>
+          <p class="hero-tagline">Fall. Learn.<br>Build. Repeat.</p>
+          <a href="#contact" class="btn-primary">Get in touch</a>
         </div>
       </div>
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="timeline-body">
-          <span class="timeline-company">AT&T</span>
-          <h3>Sr. Wireless Network Engineer</h3>
-          <p class="timeline-location">México</p>
-          <p>Senior engineering role focused on wireless network design, optimization, and large-scale infrastructure reliability.</p>
-        </div>
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
       </div>
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="timeline-body">
-          <span class="timeline-company">Ericsson</span>
-          <h3>Deployment Manager</h3>
-          <p class="timeline-location">México</p>
-          <p>Led deployment operations and project management for telecom infrastructure rollouts across Mexico.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- PROJECTS -->
-  <section class="section section-dark" id="projects">
-    <div class="section-label">04 — Projects</div>
-    <h2 class="section-title centered">Personal labs</h2>
-    <div class="projects-grid">
-      <a href="https://github.com/ArturoCastillo90/cars-data-lab" target="_blank" class="project-card">
-        <div class="project-number">01</div>
-        <h3>cars-data-lab</h3>
-        <p>Lab with Python, MySQL, Grafana and Prometheus running in Docker. Includes data ingestion, dataset cleaning, and a full monitoring stack.</p>
-        <div class="project-tags">
-          <span>Python</span><span>MySQL</span><span>Grafana</span><span>Prometheus</span><span>Docker</span>
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section-label">01 — About</div>
+      <div class="about-grid">
+        <div class="about-left">
+          <h2 class="section-title">Building the infrastructure<br>the internet runs on.</h2>
         </div>
-        <span class="project-link">View on GitHub →</span>
-      </a>
-      <a href="https://github.com/ArturoCastillo90/aws-observability-lab" target="_blank" class="project-card">
-        <div class="project-number">02</div>
-        <h3>aws-observability-lab</h3>
-        <p>AWS Observability Lab using EC2, CloudWatch Agent, IAM Roles, VPC, and Grafana dashboard. Full production-grade observability pipeline on AWS.</p>
-        <div class="project-tags">
-          <span>AWS</span><span>EC2</span><span>CloudWatch</span><span>Grafana</span><span>IAM</span>
-        </div>
-        <span class="project-link">View on GitHub →</span>
-      </a>
-      <a href="https://arturoesteva.com" class="project-card project-card--highlight">
-        <div class="project-number">03</div>
-        <h3>This portfolio</h3>
-        <p>Deployed with Terraform on AWS — S3, CloudFront, Route 53, and ACM. Infrastructure as code from zero to production.</p>
-        <div class="project-tags">
-          <span>Terraform</span><span>S3</span><span>CloudFront</span><span>Route 53</span>
-        </div>
-        <span class="project-link">You're here →</span>
-      </a>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="section" id="contact">
-    <div class="section-label">05 — Contact</div>
-    <div class="contact-grid">
-      <div class="contact-left">
-        <h2 class="section-title">Let's build<br>something<br><span class="outline">reliable.</span></h2>
-      </div>
-      <div class="contact-right">
-        <p>Open to senior Cloud, DevOps, and SRE roles. Let's talk about infrastructure, reliability, and scale.</p>
-        <div class="contact-links">
-          <a href="https://www.linkedin.com/in/arturo-esteva/" target="_blank" class="contact-link">
-            <span class="contact-link-label">LinkedIn</span>
-            <span class="contact-link-arrow">↗</span>
-          </a>
-          <a href="https://github.com/ArturoCastillo90" target="_blank" class="contact-link">
-            <span class="contact-link-label">GitHub</span>
-            <span class="contact-link-arrow">↗</span>
-          </a>
+        <div class="about-right">
+          <p>I am a Cloud & Systems Engineer with a strong background in networking, telecom, cloud infrastructure, DevOps, SRE, and web application deployment. My experience connects the foundation of networks with modern cloud-native platforms, helping applications run reliably, securely, and efficiently in production.</p>
+          <p>I work with technologies such as AWS, Kubernetes, Docker, CI/CD pipelines, automation, monitoring, and infrastructure as code. I understand how web applications are deployed, scaled, monitored, and connected to the infrastructure behind them.</p>
+          <p>My focus is building reliable platforms for modern web services — from networking and cloud architecture to containers, observability, and production support.</p>
+          <div class="about-tags">
+            <span>AWS Certified</span>
+            <span>SRE Mindset</span>
+            <span>IaC First</span>
+            <span>Production-Grade</span>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <span>© 2025 Arturo Esteva Castillo</span>
-    <span class="footer-mono">arturoesteva.com</span>
-  </footer>
+    <!-- SKILLS -->
+    <section class="section section-dark" id="skills">
+      <div class="section-label">02 — Skills</div>
+      <h2 class="section-title centered">Core competencies</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">☁</div>
+          <h3>Cloud Architecture & SRE</h3>
+          <ul>
+            <li>AWS — VPC, EC2, ALB/NLB, Auto Scaling</li>
+            <li>IAM, CloudFormation, CloudTrail</li>
+            <li>High availability & resiliency</li>
+            <li>SLI / SLO / SLA</li>
+            <li>Incident management & RCA</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">⚙</div>
+          <h3>Infrastructure as Code</h3>
+          <ul>
+            <li>Terraform & CloudFormation</li>
+            <li>Python & Bash automation</li>
+            <li>CI/CD — GitHub Actions, Jenkins</li>
+            <li>Scalable, repeatable deployments</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">◈</div>
+          <h3>Containers & Orchestration</h3>
+          <ul>
+            <li>Kubernetes & OpenShift</li>
+            <li>Docker</li>
+            <li>Microservices architecture</li>
+            <li>Production workload management</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">◎</div>
+          <h3>Observability & Monitoring</h3>
+          <ul>
+            <li>Prometheus & Grafana</li>
+            <li>Datadog & CloudWatch</li>
+            <li>Centralized logging</li>
+            <li>Metrics, tracing & alerting</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">⬡</div>
+          <h3>Networking & Security</h3>
+          <ul>
+            <li>AWS VPC, subnets, VPN</li>
+            <li>Transit Gateway, Route 53, CloudFront</li>
+            <li>IAM policies, NACLs, Security Groups</li>
+            <li>Zero Trust approach</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">◇</div>
+          <h3>Leadership & Soft Skills</h3>
+          <ul>
+            <li>Cross-functional collaboration</li>
+            <li>Strong communication</li>
+            <li>Problem-solving mindset</li>
+            <li>High-pressure environments</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="section-label">03 — Experience</div>
+      <h2 class="section-title">Where I've worked</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-body">
+            <span class="timeline-company">DISH Wireless — EchoStar</span>
+            <h3>Systems Engineer</h3>
+            <p class="timeline-location">Denver, Colorado, USA</p>
+            <p>Cloud infrastructure and systems engineering for one of the first cloud-native 5G networks in the US, built on AWS and OpenShift.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-body">
+            <span class="timeline-company">AT&T</span>
+            <h3>Sr. Wireless Network Engineer</h3>
+            <p class="timeline-location">México</p>
+            <p>Senior engineering role focused on wireless network design, optimization, and large-scale infrastructure reliability.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-body">
+            <span class="timeline-company">Ericsson</span>
+            <h3>Deployment Manager</h3>
+            <p class="timeline-location">México</p>
+            <p>Led deployment operations and project management for telecom infrastructure rollouts across Mexico.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section section-dark" id="projects">
+      <div class="section-label">04 — Projects</div>
+      <h2 class="section-title centered">Personal labs</h2>
+      <div class="projects-grid">
+        <a href="https://github.com/ArturoCastillo90/cars-data-lab" target="_blank" class="project-card">
+          <div class="project-number">01</div>
+          <h3>cars-data-lab</h3>
+          <p>Lab with Python, MySQL, Grafana and Prometheus running in Docker. Includes data ingestion, dataset cleaning, and a full monitoring stack.</p>
+          <div class="project-tags">
+            <span>Python</span><span>MySQL</span><span>Grafana</span><span>Prometheus</span><span>Docker</span>
+          </div>
+          <span class="project-link">View on GitHub →</span>
+        </a>
+        <a href="https://github.com/ArturoCastillo90/aws-observability-lab" target="_blank" class="project-card">
+          <div class="project-number">02</div>
+          <h3>aws-observability-lab</h3>
+          <p>AWS Observability Lab using EC2, CloudWatch Agent, IAM Roles, VPC, and Grafana dashboard. Full production-grade observability pipeline on AWS.</p>
+          <div class="project-tags">
+            <span>AWS</span><span>EC2</span><span>CloudWatch</span><span>Grafana</span><span>IAM</span>
+          </div>
+          <span class="project-link">View on GitHub →</span>
+        </a>
+        <a href="https://arturoesteva.com" class="project-card project-card--highlight">
+          <div class="project-number">03</div>
+          <h3>This portfolio</h3>
+          <p>Deployed with Terraform on AWS — S3, CloudFront, Route 53, and ACM. Infrastructure as code from zero to production.</p>
+          <div class="project-tags">
+            <span>Terraform</span><span>S3</span><span>CloudFront</span><span>Route 53</span>
+          </div>
+          <span class="project-link">You're here →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="section-label">05 — Contact</div>
+      <div class="contact-grid">
+        <div class="contact-left">
+          <h2 class="section-title">Let's build<br>something<br><span class="outline">reliable.</span></h2>
+        </div>
+        <div class="contact-right">
+          <p>Open to senior Cloud, DevOps, and SRE roles. Let's talk about infrastructure, reliability, and scale.</p>
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/arturo-esteva/" target="_blank" class="contact-link">
+              <span class="contact-link-label">LinkedIn</span>
+              <span class="contact-link-arrow">↗</span>
+            </a>
+            <a href="https://github.com/ArturoCastillo90" target="_blank" class="contact-link">
+              <span class="contact-link-label">GitHub</span>
+              <span class="contact-link-arrow">↗</span>
+            </a>
+            <a href="https://www.credly.com/users/arturo-esteva/badges#credly" target="_blank" class="contact-link">
+              <span class="contact-link-label">Credly</span>
+              <span class="contact-link-arrow">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <span>© 2025 Arturo Esteva Castillo</span>
+      <span class="footer-mono">arturoesteva.com</span>
+    </footer>
+
+  </div><!-- /portfolio -->
 
   <script src="script.js"></script>
 </body>
